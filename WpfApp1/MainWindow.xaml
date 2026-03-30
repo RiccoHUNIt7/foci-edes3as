@@ -1,0 +1,8 @@
+﻿<Window x:Class="Football.WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Football Players" Height="350" Width="500">
+    <Grid>
+        <DataGrid x:Name="PlayersGrid" AutoGenerateColumns="True"/>
+    </Grid>
+</Window>
